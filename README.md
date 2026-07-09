@@ -436,9 +436,6 @@ Success! Open stage view in `Blue Ocean`
 ![docker-pipeline-stage-views](images/stage-view-jenkins.png)
 
 
-The image should automatically appear on Dockerhub
-![dockerhub-automation](images/dockerhub-automation.png)
-
 ---
 
 ## Part VI: Testing full automation
